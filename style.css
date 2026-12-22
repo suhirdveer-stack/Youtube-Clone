@@ -117,10 +117,6 @@ a {
 }
 
 
-/* =========================
-   HERO SECTION
-========================= */
-
 .hero {
     min-height: 560px;
     margin: 25px 4%;
@@ -224,9 +220,6 @@ a {
 }
 
 
-/* =========================
-   GLASS TRENDING PANEL
-========================= */
 
 .trending-panel {
     width: 340px;
@@ -313,10 +306,6 @@ a {
 }
 
 
-/* =========================
-   GENERAL CONTENT SECTIONS
-========================= */
-
 .content-section {
     padding: 45px 6%;
 }
@@ -344,9 +333,6 @@ a {
 }
 
 
-/* =========================
-   RECOMMENDED VIDEO GRID
-========================= */
 
 .video-grid {
     display: grid;
@@ -417,9 +403,6 @@ a {
 }
 
 
-/* =========================
-   TRENDING COLLECTION
-========================= */
 
 .trending-section {
     padding-top: 25px;
@@ -492,9 +475,6 @@ a {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
 
 footer {
     padding: 35px 6%;
@@ -527,10 +507,6 @@ footer small {
     font-size: 10px;
 }
 
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
 
 @media (max-width: 1000px) {
 
